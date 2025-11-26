@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Primera Pagina Mia</title>
+</head>
+<body>
+    <h1> PRIMER TITULO </h1>
+    <h2> SEGUNDO TITUTULO</h2>
+    <h3> TERCER TITUTULO</h3>
+    <h4> CUARTO TITUTULO</h4>
+    <h5> QUINTO TITUTULO</h5>
+    <h6> SEXTO TITUTULO</h6>
+    <hr>
+    <P align="center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia in repellat id placeat facere! Dolores amet debitis molestiae quia ut alias vitae, necessitatibus, aliquid non reprehenderit nostrum, iusto ad quae.</P>
+    <br>
+    <P align="center">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia in repellat id placeat facere! Dolores amet debitis molestiae quia ut alias vitae, necessitatibus, aliquid non reprehenderit nostrum, iusto ad quae.</P>
+<br>
+    <blockquote>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem praesentium expedita reprehenderit culpa qui doloribus corrupti temporibus quibusdam illo tempora.</blockquote>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fb/LOGO_UNICESAR_2024.png" alt="logo upc" width="400" height="150">
+    <br>
+    <a href="Page2.html">ir a la pagina 2</a>
+    <a href="Register.html">ir al registro 2</a>
+    
+</body>
+</html>
