@@ -4,80 +4,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>entregable 1</title>
+    <title>Entregable 1</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e9f2ff;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+
+        h1, h2, h3 {
+            color: #2a4d8f;
+            text-align: center;
+        }
+
+        p {
+            max-width: 700px;
+            margin: auto;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            
+        }
+
+        ul, ol {
+            max-width: 600px;
+            margin: auto;
+            padding-left: 40px;
+        }
+
+        table {
+            margin: 20px auto;
+            width: 70%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        th {
+            background-color: #1756ca;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background-color: #dce6ff;
+        }
+
+        form {
+            width: 60%;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        label {
+            font-weight: bold;
+            color: #2a4d8f;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            border: 1px solid #2a4d8f;
+        }
+
+        button {
+            background-color: #2a4d8f;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            width: 100%;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1c3668;
+        }
+
+    </style>
 </head>
 
 <body>
-    <h1> HOJA DE VIDA </h1>
-    <h2> PERFIL ESTUDIANTIL</h2>
 
-    <P> Soy estudiante de Ingeniería de Sistemas en Valledupar, con interés en el desarrollo de software y las nuevas
+    <h1>HOJA DE VIDA</h1>
+    <h2>PERFIL ESTUDIANTIL</h2>
+
+    <p>
+        Soy estudiante de Ingeniería de Sistemas en Valledupar, con interés en el desarrollo de software y las nuevas
         tecnologías. Me caracterizo por mi disposición para aprender, mi pensamiento lógico y mi compromiso con el
-        crecimiento profesional.</P>
-    <br>
+        crecimiento profesional.
+    </p>
 
     <img src="https://cdn.pixabay.com/photo/2017/08/15/14/34/avocado-2644150_1280.jpg" alt="logo upc" width="400" height="150">
-    <br>
-    <h2>paginas de interes</h2>
+
+    <h2>Páginas de interés</h2>
     <ul>
-     <li><a href="https://www.unicesar.edu.co/">universida page</a><br> </li>
-    </ul>
-    <ul>
-     <li><a href="https://github.com/">git hub</a> <br> </li>
+        <li><a href="https://www.unicesar.edu.co/" target="_blank">Universidad</a></li>
+        <li><a href="https://github.com/" target="_blank">GitHub</a></li>
     </ul>
 
-    <h2>hobbies</h2>
+    <h2>Hobbies</h2>
     <ol type="A">
-        <li>lectura</li>
-        <li>jugar</li>
-        <li>viajar</li>
+        <li>Lectura</li>
+        <li>Jugar</li>
+        <li>Viajar</li>
     </ol>
 
-    <h2>tareas pendientes</h2>
-    <ol type="1">
-        <li>aseo</li>
-        <li>tarea</li>
-        <li>compras</li>
+    <h2>Tareas pendientes</h2>
+    <ol>
+        <li>Aseo</li>
+        <li>Tarea</li>
+        <li>Compras</li>
     </ol>
 
-    <h3>horario semanal</h3>
-<table border="1">
-    <tr>
-        <th>dia</th>
-        <th>complejidad 1-10 </th>
-        <th>tarea</th>
-    </tr>
-    <tr>
-        <td>lunes</td>
-        <td>10</td>
-        <td>claculo</td>
-    </tr>
-    <tr>
-        <td>miercoles</td>
-        <td>3</td>
-        <td>metodologia</td>
-    </tr>
-    <tr>
-        <td>domingo</td>
-        <td>5</td>
-        <td>base</td>
-    </tr>
+    <h3>Horario semanal</h3>
+    <table border="1">
+        <tr>
+            <th>Día</th>
+            <th>Complejidad (1-10)</th>
+            <th>Tarea</th>
+        </tr>
+        <tr>
+            <td>Lunes</td>
+            <td>10</td>
+            <td>Cálculo</td>
+        </tr>
+        <tr>
+            <td>Miércoles</td>
+            <td>3</td>
+            <td>Metodología</td>
+        </tr>
+        <tr>
+            <td>Domingo</td>
+            <td>5</td>
+            <td>Bases de datos</td>
+        </tr>
+    </table>
 
-</table>
-
-<h1>Formulario de contacto</h1>
+    <h1>Formulario de contacto</h1>
     <form>
-        <label for="usuario">nombre de usuario:</label><br>
-        <input type="text" placeholder="ingresa tu nombre"><br><br>
+        <label for="usuario">Nombre de usuario:</label>
+        <input type="text" id="usuario" placeholder="Ingresa tu nombre">
 
-        <label for="motivo">motivo de contacto:</label><br>
-        <input type="text" placeholder="ingrese el motivo"><br><br>
+        <label for="motivo">Motivo de contacto:</label>
+        <input type="text" id="motivo" placeholder="Ingresa el motivo">
 
-        <label for="email">correo electronico:</label><br>
-        <input type="email" placeholder="correo@ejemplo.com"><br><br>
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" placeholder="correo@ejemplo.com">
 
         <button type="submit">Enviar</button>
-
     </form>
 
 </body>
